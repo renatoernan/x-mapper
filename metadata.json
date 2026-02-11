@@ -1,0 +1,5 @@
+{
+  "name": "X-Mapper",
+  "description": "Ferramenta visual de mapeamento XML (NF-e) para SQL INSERT",
+  "requestFramePermissions": []
+}
